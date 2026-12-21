@@ -27,7 +27,7 @@
 # Media Tools manual
 
 The [Media Tools](
-  https://github.com/themartiancompany/media-tools)
+  https://media-tools.humaninstrumentalityproject.org)
 manuals.
 
 The manuals can be browser in HTML format on
