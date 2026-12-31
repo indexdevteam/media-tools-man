@@ -27,5 +27,7 @@
      insert.domain.here/volumechange.html
 .. _ytclip:
      insert.domain.here/ytclip.html
-.. _Media Tools Github git repository:
+.. _Media Tools Github source code git repository:
      https://github.com/themartiancompany/media-tools
+.. _Project's home page:
+     https://media-tools.humaninstrumentalityproject.org

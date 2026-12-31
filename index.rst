@@ -110,7 +110,9 @@ Media Tools manual pages
 See also
 ============
 
-.. [15]  `Media Tools Github git repository`_
+.. [15]  `Media Tools Github source code git repository`_
+
+.. [15]  `Project's home page`_
 
 Bugs
 =======
