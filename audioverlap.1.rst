@@ -99,63 +99,63 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* :man:`audiopic2vid`, :man:`mkslideshow`
+:man:`audiopic2vid`, :man:`mkslideshow`
 
   Creates slideshow with sound.
 
 
-* :man:`crop`
+:man:`crop`
 
   Crop videos.
 
 
-* :man:`hflip`
+:man:`hflip`
 
   Horizontally flips a media file.
 
 
-* :man:`mediaclip`
+:man:`mediaclip`
 
   Cut media files.
 
 
-* :man:`mediasplit`
+:man:`mediasplit`
 
   Splits media files.
 
 
-* :man:`mkmedia`
+:man:`mkmedia`
 
   Combines an audio and video file.
 
 
-* :man: `mktimepad`
+:man: `mktimepad`
 
   Adds a black time padding to a media file.
 
 
-* :man:`picstitch`
+:man:`picstitch`
 
   Stitches contiguous or overlapping pictures
   together.
 
 
-* :man:`subadd`
+:man:`subadd`
 
   Adds subtitles to a video file.
 
 
-* :man: `txt2pic`
+:man: `txt2pic`
 
   Converts text to a picture.
 
 
-* :man: `volumechange`
+:man: `volumechange`
 
   Changes volume of a media file.
 
 
-* :man: `ytclip`
+:man: `ytclip`
 
   Cuts clips from video URL parsed by
   the yt-dlp program (downloader for
