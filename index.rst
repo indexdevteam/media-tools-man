@@ -39,54 +39,67 @@ Media Tools manual pages
 
          Creates slideshow with sound.
 
+
 .. [2]  `audioverlap`_
 
         Overlays audio media files.
+
 
 .. [3]  `crop`_
 
         Crops videos.
 
+
 .. [4]  `hflip`_
 
         Horizontally flips a media file.
+
 
 .. [5]  `mediaclip`_
 
         Cuts media files.
 
+
 .. [6]  `mediasplit`_
 
         Splits media files.
 
+
 .. [7]  `mkmedia`_
 
         Combines an audio and video file.
+
 
 .. [8]  `mkslideshow`_
 
         Combines an audio and video file.
         Creates slideshow with sound.
 
+
 .. [9]  `mktimepad`_
 
         Adds a black time padding to a media file.
+
 
 .. [10]  `picstitch`_
 
         Stitches overlapping or contiguous pictures together.
 
+
 .. [11]  `subadd`_
 
          Adds subtitles to a video file.
+
 
 .. [12]  `txt2pic`_
 
          Converts text to a picture.
 
+
 .. [13]  `volumechange`_
 
          Changes volume of a media file.
+
 
 .. [14]  `ytclip`_
 
