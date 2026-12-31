@@ -26,15 +26,17 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: command(strong)
 .. role:: man(strong)
 
+
 ===============
-crop
+mediasplit
 ===============
 
------------------------------------------
-Crops videos
------------------------------------------
+-------------------------------------------
+Partitions (splits) videos in chunks
+-------------------------------------------
 :Version: crop |version|
 :Manual section: 1
 
@@ -42,36 +44,27 @@ Crops videos
 Synopsis
 ========
 
-mediasplit *[option]* *in-file* ( *out-prefix* )
+:command:`mediasplit` *[option]* *in-file* ( *out-prefix* )
 
 
 Description
 ===========
 
-Split media files.
+Splits media files.
 
 
 Arguments
 ==========
 
-* *box-x*
+* *in-file*
 
-  Box left upper vertex x position.
+  Input file to split.
 
 
-* *box-y*
+* *out-prefix*
 
-  Box left upper vertex y position.
+  Prefix of the output files.
 
-* *box-width*
-
-  Box width in pixel.
-  Defaults to half of the input video.
-
-* *box-height*
-
-  Box height in pixel.
-  Defaults to half of the input video.
 
 Split modes
 =============

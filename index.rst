@@ -72,19 +72,23 @@ Media Tools manual pages
 
         Adds a black time padding to a media file.
 
-.. [10]  `subadd`_
+.. [10]  `picstitch`_
+
+        Stitches overlapping or contiguous pictures together.
+
+.. [11]  `subadd`_
 
          Adds subtitles to a video file.
 
-.. [11]  `txt2pic`_
+.. [12]  `txt2pic`_
 
          Converts text to a picture.
 
-.. [12]  `volumechange`_
+.. [13]  `volumechange`_
 
          Changes volume of a media file.
 
-.. [13]  `ytclip`_
+.. [14]  `ytclip`_
 
          Cuts clips from video URL parsed by the yt-dlp
          program (downloader for popular video platforms like YouTube).
@@ -93,7 +97,7 @@ Media Tools manual pages
 See also
 ============
 
-.. [14]  `Media Tools Github git repository`_
+.. [15]  `Media Tools Github git repository`_
 
 Bugs
 =======

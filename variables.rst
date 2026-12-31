@@ -17,6 +17,8 @@
      insert.domain.here/mkslideshow.html
 .. _mktimepad:
      insert.domain.here/mktimepad.html
+.. _picstitch:
+     insert.domain.here/picstitch.html
 .. _subadd:
      insert.domain.here/subadd.html
 .. _txt2pic:
