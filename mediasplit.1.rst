@@ -141,6 +141,7 @@ Copyright
 
 Copyright Pellegrino Prevete. AGPL-3.0.
 
+
 See also
 ========
 
@@ -148,44 +149,62 @@ See also
 
   Creates slideshow with sound.
 
+
 * :man:`audioverlap`
 
   Overlays audio media files.
+
 
 * :man:`crop`
 
   Crop videos.
 
+
 * :man:`hflip`
 
   Horizontally flips a media file.
+
 
 * :man:`mediaclip`
 
   Cut media files.
 
+
 * :man:`mkmedia`
 
   Combines an audio and video file.
+
 
 * :man:`mktimepad`
 
   Adds a black time padding to a media file.
 
+
+* :man:`picstitch`
+
+  Stitches contiguous or overlapping pictures
+  together.
+
+
 * :man:`subadd`
 
   Adds subtitles to a video file.
+
 
 * :man: `txt2pic`
 
   Converts text to a picture.
 
+
 * :man: `volumechange`
 
   Changes volume of a media file.
 
+
 * :man: `ytclip`
 
-  Cuts clips from video URL parsed by the yt-dlp program (downloader for popular video platforms like YouTube).
+  Cuts clips from video URL parsed by
+  the yt-dlp program (downloader for
+  popular video platforms like YouTube).
 
 .. include:: variables.rst
