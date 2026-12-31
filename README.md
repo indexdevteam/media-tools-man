@@ -31,8 +31,15 @@ The [Media Tools](
 manuals.
 
 The manuals can be browser in HTML format on
+[`media-tools.man.humaninstrumentalityproject.org`](
+  https://media-tools.man.humaninstrumentalityproject.org)
+or on the
 [Github pages](
   https://themartiancompany.github.io/media-tools-man).
+of the manuals' source code submodule mirror on
+[`themartiancompany/media-tools-man`](
+  https://github.com/themartiancompany/media-tools-man).
+
 
 ## Installation
 
