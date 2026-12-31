@@ -26,6 +26,7 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: command(strong)
 .. role:: man(strong)
 
 ===============
@@ -42,13 +43,14 @@ audioverlap
 Synopsis
 ========
 
-audioverlap *[option]* *out-file* *[in-file]*
+:command:`audioverlap` *[option]* *out-file* *[in-file]*
 
 
 Description
 ===========
 
 Overlays audio media files.
+
 
 Arguments
 ==========
@@ -57,10 +59,12 @@ Arguments
 
   The output file.
 
+
 * *in-file*
 
   The input file which has to be overlapped.
   You need to input at least 2 input files.
+
 
 Options
 ========
@@ -69,9 +73,11 @@ Options
      
   Output to stdout.
 
+
 -h, --help,
 
   Display help message.
+
 
 -v, --verbose
      
@@ -83,10 +89,12 @@ Bugs
 
 https://github.com/themartiancompany/media-tools/-/issues
 
+
 Copyright
 =========
 
 Copyright Pellegrino Prevete. AGPL-3.0.
+
 
 See also
 ========
@@ -95,44 +103,63 @@ See also
 
   Creates slideshow with sound.
 
+
 * :man:`crop`
 
   Crop videos.
+
 
 * :man:`hflip`
 
   Horizontally flips a media file.
 
+
 * :man:`mediaclip`
 
   Cut media files.
+
 
 * :man:`mediasplit`
 
   Splits media files.
 
+
 * :man:`mkmedia`
 
   Combines an audio and video file.
+
 
 * :man: `mktimepad`
 
   Adds a black time padding to a media file.
 
+
+* :man:`picstitch`
+
+  Stitches contiguous or overlapping pictures
+  together.
+
+
 * :man:`subadd`
 
   Adds subtitles to a video file.
+
 
 * :man: `txt2pic`
 
   Converts text to a picture.
 
+
 * :man: `volumechange`
 
   Changes volume of a media file.
 
+
 * :man: `ytclip`
 
-  Cuts clips from video URL parsed by the yt-dlp program (downloader for popular video platforms like YouTube).
+  Cuts clips from video URL parsed by
+  the yt-dlp program (downloader for
+  popular video platforms like YouTube).
+
 
 .. include:: variables.rst

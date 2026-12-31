@@ -26,6 +26,7 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: command(strong)
 .. role:: man(strong)
 
 ===============
@@ -42,7 +43,7 @@ mediaclip
 Synopsis
 ========
 
-volumechange *[option]* *in-file* *volume-scale* ( *out-file* )
+:command:`volumechange` *[option]* *in-file* *volume-scale* ( *out-file* )
 
 
 Description
@@ -57,14 +58,17 @@ Arguments
 
   The input file.
 
+
 * *volume-scale*
 
   The desired volume scale as percentage from current volume.
+
 
 * *out-file*
 
   The output file path. If not given will write the new
   file as same input file name plus '.*percentage*.volume'.
+
 
 Options
 ========
@@ -100,6 +104,7 @@ Copyright
 
 Copyright Pellegrino Prevete. AGPL-3.0.
 
+
 See also
 ========
 
@@ -107,44 +112,62 @@ See also
 
   Creates slideshow with sound.
 
+
 * :man:`audioverlap`
 
   Overlays audio media files.
+
 
 * :man:`crop`
 
   Crop videos.
 
+
 * :man:`hflip`
 
   Horizontally flips a media file.
 
+
 * :man:`mediaclip`
 
-  Cut media files.
+  Cuts media files.
+
 
 * :man:`mediasplit`
 
   Splits media files.
 
+
 * :man:`mkmedia`
 
   Combines an audio and video file.
+
 
 * :man: `mktimepad`
 
   Adds a black time padding to a media file.
 
+
+* :man:`picstitch`
+
+  Stitches contiguous or overlapping pictures
+  together.
+
+
 * :man:`subadd`
 
   Adds subtitles to a video file.
+
 
 * :man: `txt2pic`
 
   Converts text to a picture.
 
+
 * :man: `ytclip`
 
-  Cuts clips from video URL parsed by the yt-dlp program (downloader for popular video platforms like YouTube).
+  Cuts clips from video URL parsed by the
+  yt-dlp program (downloader for popular
+  video platforms like YouTube).
 
 .. include:: variables.rst
