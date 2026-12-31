@@ -26,6 +26,7 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: command(strong)
 .. role:: man(strong)
 
 ===============
@@ -42,7 +43,7 @@ txt2pic
 Synopsis
 ========
 
-txt2pic *[option]* *out-pic* *[in-txt]*
+:command:`txt2pic` *[option]* *out-pic* *[in-txt]*
 
 
 Description
@@ -58,9 +59,11 @@ Arguments
 
   The input file.
 
+
 * *volume-scale*
 
   The desired volume scale as percentage from current volume.
+
 
 * *out-file*
 
@@ -75,9 +78,11 @@ Options
   Encoding format. It can be 'base64' and defaults
   to 'base64'.
 
+
 -c, --color
 
    Displays color output.
+
 
 -h, --help
 
@@ -94,6 +99,7 @@ Bugs
 
 https://github.com/themartiancompany/media-tools/-/issues
 
+
 Copyright
 =========
 
@@ -102,17 +108,21 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
+
 * :man:`audiopic2vid`, :man:`mkslideshow`
 
   Creates slideshow with sound.
+
 
 * :man:`audioverlap`
 
   Overlays audio media files.
 
+
 * :man:`crop`
 
   Crop videos.
+
 
 * :man:`hflip`
 
