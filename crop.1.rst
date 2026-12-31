@@ -26,6 +26,7 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: command(strong)
 .. role:: man(strong)
 
 ===============
@@ -42,13 +43,13 @@ Crops videos
 Synopsis
 ========
 
-crop *[option]* *input-video* *output-video* ( *box-x* *box-y* *box-width* *box-height* )
+:command:`crop` *[option]* *input-video* *output-video* ( *box-x* *box-y* *box-width* *box-height* )
 
 
 Description
 ===========
 
-Crop videos.
+Crop media files (pictures and videos).
 
 Arguments
 ==========
@@ -64,10 +65,12 @@ Arguments
   Box left upper vertex y position.
   Defaults to 0 (left upper corner).
 
+
 * *box-width*
 
   Box width in pixel.
   Defaults to half of the input video.
+
 
 * *box-height*
 
