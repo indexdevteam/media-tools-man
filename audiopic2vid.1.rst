@@ -29,6 +29,8 @@
 .. role:: command(strong)
 .. role:: man(strong)
 
+:lang: en
+
 ============================
 audiopic2vid
 ============================
